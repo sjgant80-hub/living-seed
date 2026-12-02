@@ -71,5 +71,7 @@ it never grew on), and the nights on his "Dream State Architecture: GEP-Guided M
 Regulation in Artificial Consciousness Systems," 2025 (a night's work stays inert until a wake review judges it).
 The rebound cost law follows break-it (sjgant80-hub/break-it).
 
+Draws on Distributed Synthetic Intelligence (DSI): Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC — "NEXUS — Distributed Synthetic Intelligence: Architecture, Ethics, and the GEP-Native Mind," 2026. Open Defensive Prior Art (Creative Commons).
+
 Powered by the Konomi architecture, created by Thomas Frumkin. Supplied by AI Native Solutions
 (https://www.ai-nativesolutions.com); support agreed per deployment. MIT licence — no licence fee.

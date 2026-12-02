@@ -82,6 +82,8 @@ ${rows.join('\n')}
 - The mesh and the two "devices" of organs 8–11 ran in one process. No outside adversary has tried it yet.
 - Its self-model settles to a fixed point; that is not claimed to be consciousness. Self-improvement is not claimed open-ended.
 
+Draws on Distributed Synthetic Intelligence (DSI): Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC — "NEXUS — Distributed Synthetic Intelligence: Architecture, Ethics, and the GEP-Native Mind," 2026. Open Defensive Prior Art (Creative Commons).
+
 Powered by the Konomi architecture, created by Thomas Frumkin. The behaviour watch follows Gary W. Floyd, Lumiea Systems
 Research Division — ThunderStruck Service LLC — "GEP-Based Security: Behavioral Entropy Signatures for Cybersecurity and
 DevOps," 2025; the gate draws on his "From GEP Stabilization to Dual-Map Ethical Reasoning," Derivation v0.2, and the
